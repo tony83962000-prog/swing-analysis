@@ -1,5 +1,5 @@
-const CACHE="swing-1796651120550";
-const ASSETS=["./assets/index-Bgf0c4_B.js","./assets/index-eekhzFF1.css","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest","./mediapipe/wasm/vision_wasm_internal.js","./mediapipe/wasm/vision_wasm_internal.wasm","./models/pose_landmarker_lite.task"];
+const CACHE="swing-v2-1796703432664";
+const ASSETS=["./.nojekyll","./assets/index-D0nSCY6M.js","./assets/index-eekhzFF1.css","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest","./mediapipe/wasm/vision_wasm_internal.js","./mediapipe/wasm/vision_wasm_internal.wasm","./models/pose_landmarker_lite.task"];
 self.addEventListener("install", (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
